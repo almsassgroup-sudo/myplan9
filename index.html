@@ -37,7 +37,7 @@ import{initializeApp}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-ap
 import{getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,sendPasswordResetEmail,signOut}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
 import{getFirestore,doc,onSnapshot,setDoc}from"https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 // 1) Вставьте сюда конфиг своего Firebase-проекта
-const cfg={apiKey:"YOUR_API_KEY",authDomain:"YOUR_PROJECT.firebaseapp.com",projectId:"YOUR_PROJECT",appId:"YOUR_APP_ID"};
+const cfg={apiKey:"AIzaSyDyZj2nxcjh8wf8Zh86tOOQlBNKaHqO4cg",authDomain:"my-planner-9f893.firebaseapp.com",projectId:"my-planner-9f893",appId:"1:193217786998:web:a6b06da141de6e30cf9b57"};
 const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
 let S={tasks:[],words:[],eng:{},goal:20,tpl:[],sess:[]},uid=null,tab='today',rev=false,wk=null,ed=false,err='',em='',cmo=0,sel='',gx='';
 const $=document.getElementById('app'),A={};window.A=A;
